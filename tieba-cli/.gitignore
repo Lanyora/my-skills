@@ -1,0 +1,33 @@
+# Python / 虚拟环境
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# 本地配置与凭据（禁止入库）
+.env
+.env.*
+credentials.json
+breaker.json
+.credentials-*.json
+qr.png
+
+# 临时文件与抓包素材（可能含真实 Cookie）
+.tmp/
+tmp/
+.cache/
+inbox/
+.research-probe.txt
+pytest-cache-files-*/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
