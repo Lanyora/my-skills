@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bili-cli"
+version = "1.2.0"
+description = "A four-layer Bilibili command-line tool: transport governance, endpoint parsing, use cases, contract."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Lanyora" }]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Operating System :: OS Independent",
+    "Topic :: Internet",
+]
+dependencies = [
+    "bilibili-api-python>=17.4.2",
+    "jieba>=0.42",
+]
+
+[project.urls]
+Repository = "https://github.com/Lanyora/bili-cli"
+Issues = "https://github.com/Lanyora/bili-cli/issues"
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+bili = "bili_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+bili_cli = ["store/schema.sql"]
